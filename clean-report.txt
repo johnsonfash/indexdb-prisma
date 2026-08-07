@@ -1,0 +1,1 @@
+indexdb-prisma	jest.config.js	('OK', 1)	    9203->      70 bytes
